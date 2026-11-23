@@ -1,14 +1,14 @@
 cask "slayzone" do
-  version "0.42.0"
+  version "0.43.0"
 
   on_arm do
-    sha256 "c413556d7812d9f77fd9d83357d832c8ff8eeeb21dd6cb1d929fc249444279ed"
-    url "https://github.com/debuglebowski/slayzone/releases/download/v0.42.0/SlayZone-arm64.dmg"
+    sha256 "1209eaa2760db2addf91dada39399e1a11d5add174c577014efd15c9850df832"
+    url "https://github.com/debuglebowski/slayzone/releases/download/v0.43.0/SlayZone-arm64.dmg"
   end
 
   on_intel do
-    sha256 "57249891d61c6d5b0213cf1ff5870885cd844c92f841d845839096d1550f39f2"
-    url "https://github.com/debuglebowski/slayzone/releases/download/v0.42.0/SlayZone-x64.dmg"
+    sha256 "6af3e0d0ef1579291f499531c6a9d61b52f16c9cb010399a5b2c0c988ac5ad23"
+    url "https://github.com/debuglebowski/slayzone/releases/download/v0.43.0/SlayZone-x64.dmg"
   end
 
   name "SlayZone"
